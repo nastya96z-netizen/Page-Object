@@ -11,11 +11,6 @@ public class RoomPage {
     public SelenideElement accessibleSelect = $("#accessible");
     public SelenideElement roomPriceInput = $("#roomPrice");
     public SelenideElement wifiCheckbox = $("#wifiCheckbox");
-    public SelenideElement tvCheckbox = $("#tvCheckbox");
-    public SelenideElement radioCheckbox = $("#radioCheckbox");
-    public SelenideElement refreshmentsCheckbox = $("#refreshCheckbox");
-    public SelenideElement safeCheckbox = $("#safeCheckbox");
-    public SelenideElement viewsCheckbox = $("#viewsCheckbox");
     public SelenideElement createButton = $("#createRoom");
 
     public void createRoom(String number, String type, String accessible, String price, boolean needWifi) {
