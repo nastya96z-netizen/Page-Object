@@ -1,5 +1,6 @@
 package tests;
 
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import pages.LoginPage;
 import pages.RoomPage;
@@ -10,8 +11,10 @@ import static com.codeborne.selenide.Selectors.byText;
 import static com.codeborne.selenide.Selenide.$;
 
 public class CreateRoomTest {
+    @BeforeEach
     @Test
     public void addRoom(){
+
         LoginPage loginPage = new LoginPage();
         RoomPage roomPage = new RoomPage();
         loginPage.openPage().loginInput("admin", "password");
